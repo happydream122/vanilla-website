@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio – Sara Zambrano
+# 🌐 Personal Portfolio
 
 This is my **personal portfolio website**, built to showcase my profile as a **Software Developer**, my projects, skills, technologies, and interests beyond tech.
 

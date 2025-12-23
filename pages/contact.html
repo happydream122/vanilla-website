@@ -63,7 +63,26 @@
 
 
     </div>
-    </nav>
+  </nav>
+
+  <div class="contact-container">
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+          <div class="contact-left-title">
+            <h2>Get in Touch</h2>
+            <hr>
+            <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+          </div>
+          <input type="hidden" name="access_key" value="41158069-59a1-4850-bb84-a97babea0b6c">
+          <input type="text" name="name" placeholder="Your Name" class="contact-input" required>
+
+          <input type="email" name="email" placeholder="Your Email" class="contact-input" required>
+
+          <textarea name="message" placeholder="Your Message" class="contact-input" required></textarea>
+          <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+        <div class="contact-right">
+          <img src="../src/img/pc.png">
+    </div>
 
   <!-- Profiles Section -->
   <section class="profiles-section" id="profiles">
