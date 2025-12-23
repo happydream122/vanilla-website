@@ -4,7 +4,6 @@ This is my **personal portfolio website**, built to showcase my profile as a **S
 
 The site is fully multilingual, and includes light/dark theme support, smooth animations, and a clean, modern UI.
 
-🔗 **Live demo:** *sofiaas16.github.io/Portfolio/*
 
 ---
 

@@ -1,4 +1,4 @@
-const baseTitle = "   Sara Sofia Hernandez Zambrano | Portfolio "; 
+const baseTitle = "   Ariana Marquez | Portfolio "; 
 let position = 0;
 
 function animateTitle() {
