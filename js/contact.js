@@ -1,4 +1,3 @@
-
 const languageSelector = document.querySelector(".language-selector")
 const langBtn = document.querySelector(".lang-btn")
 const langOptions = document.querySelectorAll(".lang-dropdown li")
